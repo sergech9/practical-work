@@ -61,4 +61,4 @@ git push -u origin main
 ### Просмотр статуса
 ```bash
 git status
-'''
+```
